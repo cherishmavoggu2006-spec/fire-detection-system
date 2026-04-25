@@ -1,0 +1,161 @@
+2026-04-23 19:37:34 | =======================================================
+2026-04-23 19:37:34 | Fire Detection System started
+2026-04-23 19:37:34 |   Source  : 0
+2026-04-23 19:37:34 |   Model   : models\fire.pt
+2026-04-23 19:37:34 |   Outputs : outputs
+2026-04-23 19:37:34 |   Press Q to quit
+2026-04-23 19:37:34 | =======================================================
+2026-04-23 19:37:34 | FIRE DETECTED: FIRE DETECTED
+2026-04-23 19:37:34 | Evidence saved: outputs\fire_detected_20260423_193734.jpg
+2026-04-23 19:37:46 | FIRE DETECTED: FIRE DETECTED
+2026-04-23 19:37:46 | Evidence saved: outputs\fire_detected_20260423_193746.jpg
+2026-04-23 19:37:56 | FIRE DETECTED: FIRE DETECTED
+2026-04-23 19:37:56 | Evidence saved: outputs\fire_detected_20260423_193756.jpg
+2026-04-23 19:38:03 | FIRE DETECTED: FIRE DETECTED
+2026-04-23 19:38:04 | Evidence saved: outputs\fire_detected_20260423_193803.jpg
+2026-04-23 19:38:12 | FIRE DETECTED: FIRE DETECTED
+2026-04-23 19:38:12 | Evidence saved: outputs\fire_detected_20260423_193812.jpg
+2026-04-23 19:38:18 | FIRE DETECTED: FIRE DETECTED
+2026-04-23 19:38:18 | Evidence saved: outputs\fire_detected_20260423_193818.jpg
+2026-04-23 19:38:23 | FIRE DETECTED: FIRE DETECTED
+2026-04-23 19:38:23 | Evidence saved: outputs\fire_detected_20260423_193823.jpg
+2026-04-23 19:38:29 | FIRE DETECTED: FIRE DETECTED
+2026-04-23 19:38:29 | Evidence saved: outputs\fire_detected_20260423_193829.jpg
+2026-04-23 19:38:37 | FIRE DETECTED: FIRE DETECTED
+2026-04-23 19:38:37 | Evidence saved: outputs\fire_detected_20260423_193837.jpg
+2026-04-23 19:39:03 | FIRE DETECTED: FIRE DETECTED
+2026-04-23 19:39:03 | Evidence saved: outputs\fire_detected_20260423_193903.jpg
+2026-04-23 19:39:08 | FIRE DETECTED: FIRE DETECTED
+2026-04-23 19:39:08 | Evidence saved: outputs\fire_detected_20260423_193908.jpg
+2026-04-23 19:39:13 | FIRE DETECTED: FIRE DETECTED
+2026-04-23 19:39:13 | Evidence saved: outputs\fire_detected_20260423_193913.jpg
+2026-04-23 19:39:22 | FIRE DETECTED: FIRE DETECTED
+2026-04-23 19:39:22 | Evidence saved: outputs\fire_detected_20260423_193922.jpg
+2026-04-23 19:39:59 | FIRE DETECTED: FIRE DETECTED
+2026-04-23 19:39:59 | Evidence saved: outputs\fire_detected_20260423_193959.jpg
+2026-04-23 19:40:04 | FIRE DETECTED: FIRE DETECTED
+2026-04-23 19:40:04 | Evidence saved: outputs\fire_detected_20260423_194004.jpg
+2026-04-23 19:40:13 | FIRE DETECTED: FIRE DETECTED
+2026-04-23 19:40:13 | Evidence saved: outputs\fire_detected_20260423_194013.jpg
+2026-04-23 19:40:21 | FIRE DETECTED: FIRE DETECTED
+2026-04-23 19:40:21 | Evidence saved: outputs\fire_detected_20260423_194021.jpg
+2026-04-23 19:40:30 | FIRE DETECTED: FIRE DETECTED
+2026-04-23 19:40:30 | Evidence saved: outputs\fire_detected_20260423_194030.jpg
+2026-04-23 19:40:36 | FIRE DETECTED: FIRE DETECTED
+2026-04-23 19:40:36 | Evidence saved: outputs\fire_detected_20260423_194036.jpg
+2026-04-23 19:40:43 | FIRE DETECTED: FIRE DETECTED
+2026-04-23 19:40:43 | Evidence saved: outputs\fire_detected_20260423_194043.jpg
+2026-04-23 19:40:50 | FIRE DETECTED: FIRE DETECTED
+2026-04-23 19:40:50 | Evidence saved: outputs\fire_detected_20260423_194050.jpg
+2026-04-23 19:40:55 | FIRE DETECTED: FIRE DETECTED
+2026-04-23 19:40:55 | Evidence saved: outputs\fire_detected_20260423_194055.jpg
+2026-04-23 19:41:00 | FIRE DETECTED: FIRE DETECTED
+2026-04-23 19:41:00 | Evidence saved: outputs\fire_detected_20260423_194100.jpg
+2026-04-23 19:41:02 | System stopped.
+2026-04-23 19:55:19 | =======================================================
+2026-04-23 19:55:19 | Fire Detection System started
+2026-04-23 19:55:19 |   Source  : 0
+2026-04-23 19:55:19 |   Model   : models\fire.pt
+2026-04-23 19:55:19 |   Outputs : outputs
+2026-04-23 19:55:19 |   Press Q to quit
+2026-04-23 19:55:19 | =======================================================
+2026-04-23 20:04:15 | FIRE CONFIRMED (3 frames): FIRE DETECTED
+2026-04-23 20:04:15 | Evidence saved: outputs\fire_detected_20260423_200415.jpg
+2026-04-23 20:04:28 | FIRE CONFIRMED (3 frames): FIRE DETECTED
+2026-04-23 20:04:28 | Evidence saved: outputs\fire_detected_20260423_200428.jpg
+2026-04-23 20:04:41 | FIRE CONFIRMED (3 frames): FIRE DETECTED
+2026-04-23 20:04:41 | Evidence saved: outputs\fire_detected_20260423_200441.jpg
+2026-04-23 20:04:46 | FIRE CONFIRMED (3 frames): FIRE DETECTED
+2026-04-23 20:04:46 | Evidence saved: outputs\fire_detected_20260423_200446.jpg
+2026-04-23 20:04:59 | FIRE CONFIRMED (3 frames): FIRE DETECTED
+2026-04-23 20:04:59 | Evidence saved: outputs\fire_detected_20260423_200459.jpg
+2026-04-23 20:44:02 | =======================================================
+2026-04-23 20:44:02 | Fire Detection System started
+2026-04-23 20:44:02 |   Source  : 0
+2026-04-23 20:44:02 |   Model   : models\fire.pt
+2026-04-23 20:44:02 |   Outputs : outputs
+2026-04-23 20:44:02 |   Press Q to quit
+2026-04-23 20:44:02 | =======================================================
+2026-04-23 20:44:24 | FIRE CONFIRMED (3 frames): FIRE DETECTED
+2026-04-23 20:44:24 | Evidence saved: outputs\fire_detected_20260423_204424.jpg
+2026-04-23 20:44:35 | FIRE CONFIRMED (3 frames): FIRE DETECTED
+2026-04-23 20:44:36 | Evidence saved: outputs\fire_detected_20260423_204435.jpg
+2026-04-23 20:44:41 | FIRE CONFIRMED (3 frames): FIRE DETECTED
+2026-04-23 20:44:41 | Evidence saved: outputs\fire_detected_20260423_204441.jpg
+2026-04-23 20:48:03 | System stopped.
+2026-04-23 22:44:16 | =======================================================
+2026-04-23 22:44:16 | Fire Detection System started
+2026-04-23 22:44:16 |   Source  : 0
+2026-04-23 22:44:16 |   Model   : models\fire.pt
+2026-04-23 22:44:16 |   Outputs : outputs
+2026-04-23 22:44:16 |   Press Q to quit
+2026-04-23 22:44:16 | =======================================================
+2026-04-23 22:45:02 | FIRE CONFIRMED (3 frames): FIRE DETECTED
+2026-04-23 22:45:02 | Evidence saved: outputs\fire_detected_20260423_224502.jpg
+2026-04-23 22:47:14 | FIRE CONFIRMED (3 frames): FIRE DETECTED
+2026-04-23 22:47:14 | Evidence saved: outputs\fire_detected_20260423_224714.jpg
+2026-04-23 22:48:25 | FIRE CONFIRMED (3 frames): FIRE DETECTED
+2026-04-23 22:48:25 | Evidence saved: outputs\fire_detected_20260423_224825.jpg
+2026-04-23 22:48:30 | FIRE CONFIRMED (3 frames): FIRE DETECTED
+2026-04-23 22:48:30 | Evidence saved: outputs\fire_detected_20260423_224830.jpg
+2026-04-23 22:48:35 | FIRE CONFIRMED (3 frames): FIRE DETECTED
+2026-04-23 22:48:35 | Evidence saved: outputs\fire_detected_20260423_224835.jpg
+2026-04-23 22:48:46 | FIRE CONFIRMED (3 frames): FIRE DETECTED
+2026-04-23 22:48:46 | Evidence saved: outputs\fire_detected_20260423_224846.jpg
+2026-04-23 22:50:21 | FIRE CONFIRMED (3 frames): FIRE DETECTED
+2026-04-23 22:50:21 | Evidence saved: outputs\fire_detected_20260423_225021.jpg
+2026-04-23 22:50:41 | FIRE CONFIRMED (3 frames): FIRE DETECTED
+2026-04-23 22:50:41 | Evidence saved: outputs\fire_detected_20260423_225041.jpg
+2026-04-23 22:50:46 | FIRE CONFIRMED (3 frames): FIRE DETECTED
+2026-04-23 22:50:46 | Evidence saved: outputs\fire_detected_20260423_225046.jpg
+2026-04-23 22:50:51 | FIRE CONFIRMED (3 frames): FIRE DETECTED
+2026-04-23 22:50:51 | Evidence saved: outputs\fire_detected_20260423_225051.jpg
+2026-04-23 22:51:03 | FIRE CONFIRMED (3 frames): FIRE DETECTED
+2026-04-23 22:51:03 | Evidence saved: outputs\fire_detected_20260423_225103.jpg
+2026-04-23 22:51:19 | FIRE CONFIRMED (3 frames): FIRE DETECTED
+2026-04-23 22:51:19 | Evidence saved: outputs\fire_detected_20260423_225119.jpg
+2026-04-23 22:51:24 | FIRE CONFIRMED (3 frames): FIRE DETECTED
+2026-04-23 22:51:24 | Evidence saved: outputs\fire_detected_20260423_225124.jpg
+2026-04-23 22:51:34 | FIRE CONFIRMED (3 frames): FIRE DETECTED
+2026-04-23 22:51:34 | Evidence saved: outputs\fire_detected_20260423_225134.jpg
+2026-04-23 22:51:45 | FIRE CONFIRMED (3 frames): FIRE DETECTED
+2026-04-23 22:51:45 | Evidence saved: outputs\fire_detected_20260423_225145.jpg
+2026-04-23 22:52:38 | FIRE CONFIRMED (3 frames): FIRE DETECTED
+2026-04-23 22:52:38 | Evidence saved: outputs\fire_detected_20260423_225238.jpg
+2026-04-23 22:53:13 | FIRE CONFIRMED (3 frames): FIRE DETECTED
+2026-04-23 22:53:13 | Evidence saved: outputs\fire_detected_20260423_225313.jpg
+2026-04-23 22:53:18 | FIRE CONFIRMED (3 frames): FIRE DETECTED
+2026-04-23 22:53:18 | Evidence saved: outputs\fire_detected_20260423_225318.jpg
+2026-04-23 22:54:11 | FIRE CONFIRMED (3 frames): FIRE DETECTED
+2026-04-23 22:54:11 | Evidence saved: outputs\fire_detected_20260423_225411.jpg
+2026-04-23 22:54:18 | FIRE CONFIRMED (3 frames): FIRE DETECTED
+2026-04-23 22:54:18 | Evidence saved: outputs\fire_detected_20260423_225418.jpg
+2026-04-23 22:57:13 | FIRE CONFIRMED (3 frames): FIRE DETECTED
+2026-04-23 22:57:13 | Evidence saved: outputs\fire_detected_20260423_225713.jpg
+2026-04-23 22:58:23 | FIRE CONFIRMED (3 frames): FIRE DETECTED
+2026-04-23 22:58:23 | Evidence saved: outputs\fire_detected_20260423_225823.jpg
+2026-04-23 23:03:04 | FIRE CONFIRMED (3 frames): FIRE DETECTED
+2026-04-23 23:03:04 | Evidence saved: outputs\fire_detected_20260423_230304.jpg
+2026-04-23 23:08:10 | System stopped.
+2026-04-25 13:28:12 | =======================================================
+2026-04-25 13:28:12 | Fire Detection System started
+2026-04-25 13:28:12 |   Source  : 0
+2026-04-25 13:28:12 |   Model   : models\fire.pt
+2026-04-25 13:28:12 |   Outputs : outputs
+2026-04-25 13:28:12 |   Press Q to quit
+2026-04-25 13:28:12 | =======================================================
+2026-04-25 13:28:17 | FIRE DETECTED: FIRE DETECTED
+2026-04-25 13:28:17 | Evidence saved: outputs\fire_detected_20260425_132817.jpg
+2026-04-25 13:28:22 | FIRE DETECTED: FIRE DETECTED
+2026-04-25 13:28:22 | Evidence saved: outputs\fire_detected_20260425_132822.jpg
+2026-04-25 13:28:36 | System stopped.
+2026-04-25 13:34:02 | =======================================================
+2026-04-25 13:34:02 | Fire Detection System started
+2026-04-25 13:34:02 |   Source  : 0
+2026-04-25 13:34:02 |   Model   : models\fire.pt
+2026-04-25 13:34:02 |   Outputs : outputs
+2026-04-25 13:34:02 |   Press Q to quit
+2026-04-25 13:34:02 | =======================================================
+2026-04-25 13:34:13 | FIRE DETECTED: FIRE DETECTED
+2026-04-25 13:34:13 | Evidence saved: outputs\fire_detected_20260425_133413.jpg
+2026-04-25 13:35:19 | System stopped.
